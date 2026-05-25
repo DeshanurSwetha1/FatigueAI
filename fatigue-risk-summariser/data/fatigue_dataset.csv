@@ -1,0 +1,501 @@
+employee_id,work_hours,sleep_duration,shift_type,stress_level,environmental_conditions,narrative_text,date,risk_level
+EMP0001,4.4,7.3,night,5,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-02,Low
+EMP0002,5.2,9.2,day,7,normal,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-04,Low
+EMP0003,11.9,7.0,extended,9,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-29,Medium
+EMP0004,14.6,9.0,extended,3,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-20,Low
+EMP0005,5.4,8.2,day,7,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-25,Low
+EMP0006,10.4,2.8,extended,2,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-12,Medium
+EMP0007,16.1,7.1,night,10,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-17,Medium
+EMP0008,17.8,8.3,day,4,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-02,Low
+EMP0009,9.2,5.2,rotating,4,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-24,Medium
+EMP0010,7.4,6.5,extended,8,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-03,Medium
+EMP0011,14.9,8.8,day,4,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-16,Low
+EMP0012,17.2,4.1,night,6,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-17,High
+EMP0013,6.0,7.3,night,3,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-12,Low
+EMP0014,16.6,6.9,rotating,7,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-19,Medium
+EMP0015,16.1,8.2,night,3,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-27,Low
+EMP0016,17.9,5.4,rotating,9,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-05,High
+EMP0017,11.5,7.6,rotating,5,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-07,Low
+EMP0018,14.1,2.5,night,5,poor lighting,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-19,High
+EMP0019,12.5,7.3,rotating,3,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-11,Medium
+EMP0020,16.9,9.4,rotating,10,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-03-31,Medium
+EMP0021,15.6,9.1,night,5,normal,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-04,Medium
+EMP0022,10.8,3.1,night,2,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-09,Medium
+EMP0023,12.5,6.5,night,4,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-16,Medium
+EMP0024,10.1,7.4,extended,9,normal,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-02,Low
+EMP0025,11.8,2.7,night,10,normal,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-18,High
+EMP0026,4.4,3.0,day,6,poor lighting,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-16,Medium
+EMP0027,5.9,4.1,extended,10,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-14,Medium
+EMP0028,10.0,3.2,extended,7,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-07,Medium
+EMP0029,4.8,7.3,day,6,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-11,Low
+EMP0030,6.6,3.6,night,8,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-05,Medium
+EMP0031,5.4,8.9,day,9,normal,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-17,Low
+EMP0032,16.1,6.1,night,1,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-19,Medium
+EMP0033,10.4,8.4,extended,7,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-12,Low
+EMP0034,14.3,2.9,rotating,1,normal,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-30,Medium
+EMP0035,11.4,9.4,day,1,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-11,Low
+EMP0036,7.3,7.6,night,2,poor lighting,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-18,Low
+EMP0037,12.2,5.6,rotating,9,hot,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-08,Medium
+EMP0038,9.5,4.3,extended,5,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-26,Medium
+EMP0039,17.9,10.0,night,2,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-26,Medium
+EMP0040,16.3,9.1,rotating,6,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-10,Medium
+EMP0041,17.8,7.1,day,9,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-11,Medium
+EMP0042,16.3,3.3,day,5,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-20,Medium
+EMP0043,14.0,7.0,rotating,4,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-23,Medium
+EMP0044,5.3,8.8,rotating,7,normal,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-02,Low
+EMP0045,7.7,7.3,extended,8,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-03-31,Low
+EMP0046,16.7,9.1,day,9,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-30,Medium
+EMP0047,4.6,5.7,day,6,hot,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-05,Low
+EMP0048,14.9,3.3,night,7,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-14,High
+EMP0049,14.3,2.7,extended,6,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-19,High
+EMP0050,9.4,7.8,extended,1,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-01-01,Low
+EMP0051,16.2,8.7,day,4,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-01-16,Low
+EMP0052,17.5,9.0,rotating,5,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-16,Medium
+EMP0053,8.6,8.8,day,1,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-01,Low
+EMP0054,5.5,4.5,rotating,7,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-07,Medium
+EMP0055,9.4,6.3,night,10,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-07,Medium
+EMP0056,11.5,9.4,rotating,4,cold,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-09,Low
+EMP0057,13.3,7.2,rotating,2,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-09,Low
+EMP0058,8.1,5.5,night,3,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-06,Low
+EMP0059,12.0,3.8,day,7,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-06,Medium
+EMP0060,13.2,6.8,extended,8,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-19,Medium
+EMP0061,15.1,9.3,day,3,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-10,Low
+EMP0062,15.5,5.0,rotating,4,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-22,Medium
+EMP0063,10.7,4.3,extended,2,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-10,Medium
+EMP0064,9.6,5.4,day,3,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-10,Low
+EMP0065,13.7,8.5,day,8,poor lighting,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-28,Low
+EMP0066,13.3,8.5,rotating,9,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-23,Medium
+EMP0067,10.0,9.2,extended,9,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-03,Low
+EMP0068,12.9,4.4,extended,9,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-17,High
+EMP0069,7.3,7.9,rotating,6,poor lighting,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-24,Low
+EMP0070,6.1,5.4,day,4,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-02-03,Low
+EMP0071,6.9,5.6,extended,7,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-01,Low
+EMP0072,12.1,9.1,day,8,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-19,Low
+EMP0073,9.9,9.7,night,9,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-18,Low
+EMP0074,8.7,2.7,night,7,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-27,High
+EMP0075,16.7,6.5,day,10,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-03-25,Medium
+EMP0076,7.6,3.9,night,6,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-02-01,Medium
+EMP0077,14.5,5.3,rotating,7,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-29,Medium
+EMP0078,18.0,6.5,night,6,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-13,Medium
+EMP0079,7.5,2.7,night,1,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-28,Medium
+EMP0080,7.1,6.7,rotating,5,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-24,Medium
+EMP0081,14.9,7.9,rotating,3,normal,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-22,Medium
+EMP0082,16.7,6.8,extended,7,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-04-09,Medium
+EMP0083,7.4,8.7,day,5,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-18,Low
+EMP0084,9.2,5.7,rotating,9,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-24,Medium
+EMP0085,12.9,9.7,night,8,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-16,Medium
+EMP0086,15.3,4.5,extended,9,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-28,High
+EMP0087,15.6,8.9,rotating,2,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-31,Low
+EMP0088,8.7,7.5,rotating,8,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-05,Low
+EMP0089,7.9,4.4,rotating,10,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-12-17,Medium
+EMP0090,14.1,3.1,night,8,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-14,High
+EMP0091,4.2,5.9,night,5,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-09,Low
+EMP0092,11.7,5.3,extended,6,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-03,Medium
+EMP0093,8.3,5.9,day,4,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-07,Low
+EMP0094,14.7,6.5,night,3,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-17,Medium
+EMP0095,11.3,9.8,day,5,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-12,Low
+EMP0096,4.2,3.8,night,9,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-04-15,Medium
+EMP0097,5.8,7.7,day,8,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-12-03,Low
+EMP0098,8.8,6.1,rotating,1,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-30,Low
+EMP0099,5.0,5.5,night,1,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-02-10,Low
+EMP0100,11.8,4.4,night,7,outdoor,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-21,Medium
+EMP0101,16.0,5.8,rotating,7,poor lighting,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-13,Medium
+EMP0102,17.3,8.1,night,4,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-19,Medium
+EMP0103,6.2,6.6,extended,7,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-29,Low
+EMP0104,13.9,4.2,day,8,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-20,Medium
+EMP0105,13.3,7.2,extended,4,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-02,Medium
+EMP0106,15.6,9.3,day,2,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-27,Low
+EMP0107,8.0,6.8,extended,2,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-10-31,Low
+EMP0108,11.6,4.5,day,8,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-08,Medium
+EMP0109,4.4,7.0,day,4,outdoor,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-02,Low
+EMP0110,10.6,8.2,rotating,8,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-07,Low
+EMP0111,5.3,6.2,extended,6,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-08,Low
+EMP0112,9.8,3.7,rotating,8,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-09,Medium
+EMP0113,7.5,3.2,extended,2,outdoor,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-04-28,Medium
+EMP0114,9.8,6.6,rotating,4,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-19,Low
+EMP0115,7.7,2.9,rotating,3,cold,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-28,Medium
+EMP0116,15.2,7.2,rotating,3,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-12-08,Medium
+EMP0117,15.8,4.2,extended,2,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-22,High
+EMP0118,13.9,4.7,extended,7,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-01-02,Medium
+EMP0119,16.9,5.4,night,9,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-02-17,High
+EMP0120,8.8,8.9,rotating,9,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-15,Low
+EMP0121,12.1,8.8,night,8,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-26,Low
+EMP0122,11.6,6.6,rotating,8,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-01,Medium
+EMP0123,16.0,5.4,day,7,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-10-30,Medium
+EMP0124,17.8,5.4,extended,3,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-21,High
+EMP0125,5.4,5.0,day,8,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-25,Medium
+EMP0126,13.2,5.6,day,3,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-01,Low
+EMP0127,5.1,5.5,extended,6,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-11,Low
+EMP0128,12.8,3.0,night,5,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-07,High
+EMP0129,13.9,8.2,extended,2,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-21,Low
+EMP0130,8.1,8.5,extended,6,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-14,Low
+EMP0131,6.5,7.6,day,3,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-21,Low
+EMP0132,12.2,6.2,extended,4,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-01,Medium
+EMP0133,15.3,2.6,night,5,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-30,High
+EMP0134,17.5,4.7,extended,5,outdoor,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-09,High
+EMP0135,5.5,8.9,rotating,7,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-10-31,Low
+EMP0136,13.2,9.8,day,5,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-24,Low
+EMP0137,16.6,8.7,rotating,4,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-21,Medium
+EMP0138,14.7,8.2,day,3,bright lights,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-08,Low
+EMP0139,9.1,2.8,day,3,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-12,Low
+EMP0140,11.6,3.5,rotating,6,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-22,High
+EMP0141,17.5,9.6,rotating,5,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-30,Medium
+EMP0142,17.5,3.6,rotating,7,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-25,High
+EMP0143,9.2,3.4,extended,5,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-01,Medium
+EMP0144,12.7,6.0,rotating,9,poor lighting,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-14,Medium
+EMP0145,16.7,8.7,extended,5,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-17,Medium
+EMP0146,10.9,4.8,night,2,poor lighting,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-19,Medium
+EMP0147,14.4,7.5,extended,9,poor lighting,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-12,Medium
+EMP0148,12.6,8.8,day,5,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-04,Low
+EMP0149,16.0,9.6,rotating,2,poor lighting,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-13,Low
+EMP0150,5.7,3.9,day,8,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-15,Medium
+EMP0151,4.7,9.8,night,6,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-07,Low
+EMP0152,6.9,8.2,night,4,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-27,Low
+EMP0153,6.0,8.9,rotating,3,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-31,Low
+EMP0154,4.2,2.7,rotating,4,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-20,Medium
+EMP0155,11.4,8.1,extended,2,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-18,Low
+EMP0156,7.1,5.9,day,10,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-10,Low
+EMP0157,4.9,9.7,extended,8,cold,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-24,Low
+EMP0158,16.6,5.8,night,6,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-17,Medium
+EMP0159,14.0,6.9,rotating,7,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-25,Medium
+EMP0160,5.6,8.4,night,9,cold,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-01,Low
+EMP0161,9.6,8.7,rotating,2,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-09,Low
+EMP0162,13.6,9.7,day,8,normal,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-05,Low
+EMP0163,9.2,8.1,day,3,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-06,Low
+EMP0164,9.0,3.4,day,7,hot,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-02-08,Medium
+EMP0165,7.0,6.8,night,8,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-29,Medium
+EMP0166,14.7,5.3,night,10,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-06,High
+EMP0167,12.6,8.6,day,9,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-21,Low
+EMP0168,8.3,7.8,rotating,6,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-23,Low
+EMP0169,6.0,5.5,day,1,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-04,Low
+EMP0170,6.2,5.9,rotating,5,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-27,Low
+EMP0171,6.2,2.9,day,10,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2026-02-18,Medium
+EMP0172,12.5,5.7,rotating,7,noisy,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-30,Medium
+EMP0173,13.5,3.3,extended,10,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-17,High
+EMP0174,4.8,9.9,rotating,4,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-22,Low
+EMP0175,11.0,3.4,night,7,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-13,High
+EMP0176,15.7,6.3,day,6,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-07,Low
+EMP0177,16.1,9.4,extended,10,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-16,Medium
+EMP0178,4.3,3.4,night,6,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-01,Medium
+EMP0179,5.2,9.4,night,2,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-16,Low
+EMP0180,8.3,5.5,night,6,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-09,Medium
+EMP0181,11.1,3.4,rotating,6,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-27,Medium
+EMP0182,6.4,4.4,day,3,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-31,Low
+EMP0183,10.3,8.2,rotating,10,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-21,Low
+EMP0184,12.8,6.0,day,5,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-04-10,Low
+EMP0185,4.8,5.9,day,5,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-22,Low
+EMP0186,12.1,5.4,extended,1,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-13,Low
+EMP0187,11.0,7.0,extended,1,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-07,Low
+EMP0188,7.5,3.8,extended,8,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-23,Medium
+EMP0189,8.0,5.3,rotating,7,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-15,Medium
+EMP0190,4.9,7.4,extended,2,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-11,Low
+EMP0191,6.1,7.0,night,2,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-12,Low
+EMP0192,12.3,5.4,rotating,2,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-15,Medium
+EMP0193,13.4,8.6,day,9,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-19,Low
+EMP0194,6.5,5.2,rotating,4,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-10,Low
+EMP0195,5.1,3.5,day,2,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-21,Low
+EMP0196,6.3,5.3,night,10,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-17,Medium
+EMP0197,7.3,7.6,rotating,8,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-28,Low
+EMP0198,15.3,4.8,night,8,hot,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-06,High
+EMP0199,9.3,4.6,extended,9,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-25,Medium
+EMP0200,13.0,4.4,day,6,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-28,Medium
+EMP0201,7.8,8.2,night,9,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-05,Medium
+EMP0202,10.3,4.2,day,6,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-17,Medium
+EMP0203,17.9,4.3,night,6,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-03,High
+EMP0204,15.1,7.4,day,3,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-01,Low
+EMP0205,10.6,8.2,day,10,normal,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-22,Low
+EMP0206,17.2,3.6,extended,10,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-27,High
+EMP0207,9.9,2.9,extended,10,normal,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-22,High
+EMP0208,11.2,2.6,night,4,hot,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-28,Medium
+EMP0209,9.8,4.3,rotating,2,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-10,Medium
+EMP0210,11.8,9.9,extended,7,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-23,Low
+EMP0211,15.0,2.6,night,6,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-01,High
+EMP0212,4.6,5.0,rotating,9,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-04,Medium
+EMP0213,12.8,7.7,day,3,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-19,Low
+EMP0214,6.8,2.8,rotating,1,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-17,Medium
+EMP0215,7.5,6.6,rotating,4,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-12,Low
+EMP0216,9.2,3.4,extended,7,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-12,Medium
+EMP0217,16.9,6.2,rotating,9,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-10,Medium
+EMP0218,15.5,7.0,rotating,9,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-08,Medium
+EMP0219,10.2,4.7,night,7,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-29,Medium
+EMP0220,16.8,8.0,extended,10,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-04-09,Medium
+EMP0221,11.2,5.5,day,3,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-06,Low
+EMP0222,4.9,2.8,rotating,6,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-20,Medium
+EMP0223,17.3,7.6,extended,6,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-03,Medium
+EMP0224,8.4,5.3,night,5,normal,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-03-12,Medium
+EMP0225,11.9,5.4,rotating,5,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-05,Medium
+EMP0226,16.8,4.6,night,8,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-10,High
+EMP0227,10.2,9.2,rotating,2,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-12,Low
+EMP0228,8.2,4.7,night,3,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-19,Low
+EMP0229,15.1,9.9,extended,4,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-08,Medium
+EMP0230,17.8,6.0,day,3,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-17,Medium
+EMP0231,11.4,7.9,day,7,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-15,Low
+EMP0232,11.2,6.0,night,3,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-08,Medium
+EMP0233,15.6,9.0,night,9,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-18,Medium
+EMP0234,8.8,7.8,rotating,9,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-02-23,Low
+EMP0235,7.8,9.7,day,5,poor lighting,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-28,Low
+EMP0236,13.2,3.7,rotating,10,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-18,High
+EMP0237,4.6,2.7,rotating,10,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-03,Medium
+EMP0238,11.0,7.3,rotating,9,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-26,Medium
+EMP0239,9.7,8.6,day,8,bright lights,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-03-19,Low
+EMP0240,6.9,6.1,night,10,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-30,Medium
+EMP0241,9.2,3.5,day,9,hot,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-30,Medium
+EMP0242,6.0,5.9,rotating,1,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-11,Low
+EMP0243,6.2,9.0,rotating,6,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-22,Low
+EMP0244,16.3,6.0,day,8,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-20,Medium
+EMP0245,12.2,4.3,day,1,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-27,Medium
+EMP0246,10.6,7.4,day,9,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-08,Low
+EMP0247,9.1,4.5,rotating,7,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-15,Medium
+EMP0248,11.7,4.0,extended,2,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-09,Medium
+EMP0249,13.5,9.9,night,2,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-23,Low
+EMP0250,17.1,5.0,night,3,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-16,Medium
+EMP0251,5.9,2.8,extended,6,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-21,Medium
+EMP0252,8.6,6.4,rotating,10,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-22,Medium
+EMP0253,8.7,4.7,extended,9,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-02-11,Medium
+EMP0254,8.6,2.6,extended,2,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-03,Medium
+EMP0255,7.7,7.0,night,10,bright lights,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-30,Medium
+EMP0256,14.1,6.4,night,7,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-04-20,Medium
+EMP0257,6.7,7.8,rotating,8,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-13,Low
+EMP0258,14.8,5.6,day,8,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-17,Medium
+EMP0259,13.3,4.9,extended,9,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-01,High
+EMP0260,9.0,5.1,extended,5,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-16,Medium
+EMP0261,17.6,4.2,rotating,5,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-03,High
+EMP0262,8.9,4.9,rotating,5,normal,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-06,Medium
+EMP0263,9.5,9.2,night,6,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-14,Low
+EMP0264,16.9,3.1,extended,5,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-12,High
+EMP0265,7.8,6.7,night,2,noisy,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-08,Low
+EMP0266,7.3,4.2,extended,2,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-03,Medium
+EMP0267,17.5,3.5,extended,3,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-27,High
+EMP0268,8.0,8.2,day,5,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-13,Low
+EMP0269,14.1,6.5,night,1,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-19,Medium
+EMP0270,10.9,5.5,day,5,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-04,Low
+EMP0271,8.7,9.5,extended,8,noisy,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-30,Low
+EMP0272,8.6,8.6,rotating,8,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-25,Low
+EMP0273,11.9,8.4,night,4,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-09,Low
+EMP0274,13.4,3.2,night,3,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-02-24,Medium
+EMP0275,10.3,5.4,rotating,5,hot,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-03,Low
+EMP0276,13.7,7.4,day,1,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-19,Low
+EMP0277,16.5,6.3,day,5,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-24,Medium
+EMP0278,5.9,4.1,extended,3,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-23,Medium
+EMP0279,10.6,6.6,night,9,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-05,Medium
+EMP0280,5.1,9.0,rotating,8,normal,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-31,Low
+EMP0281,11.1,6.6,night,10,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-16,Medium
+EMP0282,14.0,7.6,day,8,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-14,Low
+EMP0283,10.4,6.3,extended,1,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-23,Low
+EMP0284,14.4,8.6,day,10,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-30,Medium
+EMP0285,4.8,6.6,extended,2,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-14,Low
+EMP0286,13.0,3.5,rotating,7,cold,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-22,High
+EMP0287,13.3,7.6,night,9,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-29,Medium
+EMP0288,11.4,6.5,day,4,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-11,Low
+EMP0289,9.9,7.9,night,7,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-30,Low
+EMP0290,16.3,3.9,day,2,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-22,Medium
+EMP0291,4.2,9.1,day,4,normal,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-04-20,Low
+EMP0292,16.2,7.5,day,4,cold,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-28,Low
+EMP0293,14.9,8.2,rotating,3,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-02-06,Low
+EMP0294,15.5,8.3,rotating,4,noisy,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-03,Medium
+EMP0295,11.8,4.6,night,10,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-07,Medium
+EMP0296,17.2,9.8,rotating,7,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-14,Medium
+EMP0297,14.6,5.3,night,8,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-11,High
+EMP0298,10.5,3.6,extended,1,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-14,Medium
+EMP0299,6.8,4.3,extended,2,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-05,Medium
+EMP0300,4.7,8.7,day,7,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-11,Low
+EMP0301,13.4,6.9,extended,4,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-02-10,Medium
+EMP0302,17.1,2.6,extended,2,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-10-30,High
+EMP0303,11.7,9.4,extended,5,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-13,Low
+EMP0304,11.2,4.5,extended,8,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-06,High
+EMP0305,9.8,5.3,night,10,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-24,Medium
+EMP0306,12.1,9.5,rotating,7,noisy,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-03,Low
+EMP0307,7.4,6.8,rotating,9,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-11-15,Medium
+EMP0308,14.3,6.0,night,6,noisy,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-24,Medium
+EMP0309,17.9,9.2,day,1,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-08,Low
+EMP0310,5.9,2.5,day,4,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-26,Medium
+EMP0311,4.8,5.9,extended,10,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-24,Low
+EMP0312,4.2,6.6,rotating,9,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-24,Medium
+EMP0313,10.0,7.7,day,3,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-21,Low
+EMP0314,7.5,7.1,rotating,6,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-08,Low
+EMP0315,11.9,5.5,rotating,4,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-12,Medium
+EMP0316,4.4,7.4,extended,7,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-28,Low
+EMP0317,6.4,2.6,extended,8,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-05,High
+EMP0318,16.5,9.8,night,1,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-28,Low
+EMP0319,13.6,9.4,day,5,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-24,Low
+EMP0320,14.5,6.9,day,7,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-05,Low
+EMP0321,9.4,8.8,rotating,9,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-03,Medium
+EMP0322,17.6,6.3,day,1,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-04-09,Low
+EMP0323,17.4,8.3,rotating,7,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-03,Medium
+EMP0324,17.2,5.2,night,7,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-10,High
+EMP0325,8.1,8.3,day,4,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-20,Low
+EMP0326,6.2,8.4,rotating,7,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-05,Low
+EMP0327,9.0,4.8,day,5,noisy,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-12,Low
+EMP0328,11.2,6.7,day,2,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-12-08,Low
+EMP0329,8.5,7.0,day,7,hot,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-19,Low
+EMP0330,11.8,7.9,night,4,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-03-16,Low
+EMP0331,10.9,4.8,night,2,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-11,Medium
+EMP0332,9.1,8.4,extended,4,poor lighting,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-09,Low
+EMP0333,4.1,3.5,rotating,7,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-21,Medium
+EMP0334,8.7,5.0,night,10,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-25,Medium
+EMP0335,8.4,4.0,rotating,7,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-02,Medium
+EMP0336,7.9,4.9,rotating,7,normal,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-08,Medium
+EMP0337,13.5,6.6,day,9,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-06,Medium
+EMP0338,13.7,4.7,extended,7,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-26,Medium
+EMP0339,9.9,3.7,day,7,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-27,Medium
+EMP0340,16.9,6.5,day,7,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-10-31,Medium
+EMP0341,12.9,6.5,day,2,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-11,Low
+EMP0342,12.6,3.7,extended,10,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-08,High
+EMP0343,7.1,3.2,night,9,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-18,Medium
+EMP0344,13.7,7.6,rotating,3,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-02,Low
+EMP0345,5.2,9.4,rotating,3,hot,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-02,Low
+EMP0346,8.9,6.4,extended,2,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-06,Low
+EMP0347,14.0,2.8,rotating,1,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-06,High
+EMP0348,14.4,9.5,night,9,poor lighting,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-03,Medium
+EMP0349,7.2,9.7,night,7,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-17,Low
+EMP0350,6.8,7.1,extended,10,cold,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-10-30,Low
+EMP0351,13.9,4.6,day,2,outdoor,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-12,Medium
+EMP0352,5.6,4.0,rotating,8,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-11-23,Medium
+EMP0353,8.9,3.4,night,8,outdoor,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-22,Medium
+EMP0354,8.4,7.5,rotating,4,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-23,Low
+EMP0355,9.9,6.3,extended,3,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-12-25,Low
+EMP0356,13.0,7.7,night,3,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-24,Low
+EMP0357,12.7,8.8,day,6,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-10,Low
+EMP0358,11.1,9.7,extended,8,bright lights,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-12,Medium
+EMP0359,6.3,5.8,day,10,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-13,Low
+EMP0360,8.0,4.2,extended,8,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-31,Medium
+EMP0361,11.6,4.5,day,6,outdoor,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-10,Medium
+EMP0362,14.3,5.7,rotating,4,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-03,Medium
+EMP0363,5.2,9.0,night,2,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-03,Low
+EMP0364,12.9,7.8,night,3,outdoor,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-03-07,Low
+EMP0365,11.5,6.8,night,10,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-13,Medium
+EMP0366,11.2,9.6,night,2,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-13,Low
+EMP0367,5.8,9.0,night,3,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-02-24,Low
+EMP0368,10.9,7.6,rotating,10,bright lights,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-22,Medium
+EMP0369,16.3,7.3,extended,2,poor lighting,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-11-02,Medium
+EMP0370,17.3,5.3,day,6,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-01,Medium
+EMP0371,15.9,7.7,extended,9,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-03-05,Medium
+EMP0372,8.0,4.9,night,9,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-01-31,Medium
+EMP0373,4.6,8.2,day,8,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-06,Low
+EMP0374,10.0,9.9,rotating,3,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-05,Low
+EMP0375,9.2,4.4,day,3,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-10-31,Low
+EMP0376,5.3,5.7,day,2,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-09,Low
+EMP0377,13.5,4.2,day,1,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-29,Medium
+EMP0378,5.9,5.7,night,2,cold,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-02,Low
+EMP0379,8.2,5.3,night,7,bright lights,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-11,Medium
+EMP0380,13.1,2.6,rotating,8,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-19,High
+EMP0381,12.6,9.4,night,8,normal,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-24,Medium
+EMP0382,9.4,6.9,rotating,7,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-24,Low
+EMP0383,11.7,3.1,rotating,10,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-11,High
+EMP0384,12.5,4.0,extended,4,hot,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-26,Medium
+EMP0385,11.0,3.3,day,10,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-26,High
+EMP0386,16.1,3.5,extended,10,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-05,High
+EMP0387,17.8,6.0,day,2,poor lighting,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-25,Medium
+EMP0388,4.8,2.8,rotating,7,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-12,Medium
+EMP0389,13.0,5.5,night,9,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-02-08,Medium
+EMP0390,17.6,9.4,rotating,3,cold,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-17,Medium
+EMP0391,13.0,7.4,extended,5,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-04-14,Low
+EMP0392,5.6,9.4,day,10,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-29,Low
+EMP0393,4.2,3.5,rotating,8,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-21,Medium
+EMP0394,14.9,3.5,day,5,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-02,Medium
+EMP0395,4.9,4.5,day,10,cold,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-19,Medium
+EMP0396,11.9,6.2,night,6,hot,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-03,Medium
+EMP0397,14.4,3.4,day,1,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-25,Medium
+EMP0398,16.9,5.2,day,3,poor lighting,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-03-02,Medium
+EMP0399,14.1,5.6,day,5,poor lighting,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-29,Medium
+EMP0400,6.5,9.3,day,9,cold,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-30,Low
+EMP0401,8.3,8.3,extended,2,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-08,Low
+EMP0402,14.4,8.4,extended,4,hot,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-23,Medium
+EMP0403,14.3,8.3,night,9,noisy,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-01-14,Medium
+EMP0404,12.9,6.6,rotating,1,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-02-09,Low
+EMP0405,7.3,6.5,day,8,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-04-05,Low
+EMP0406,15.8,4.2,rotating,7,cold,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-01,Medium
+EMP0407,15.5,3.5,day,2,cold,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-27,Medium
+EMP0408,17.0,8.9,rotating,7,hot,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-02-18,Medium
+EMP0409,5.9,9.6,day,10,noisy,"Feeling fine today, had adequate rest and workload is manageable.",2026-03-17,Low
+EMP0410,5.7,4.9,night,6,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-31,Medium
+EMP0411,6.2,3.4,day,5,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-22,Low
+EMP0412,9.0,4.4,day,9,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-21,Medium
+EMP0413,17.3,3.8,night,8,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-02,High
+EMP0414,4.2,3.5,night,4,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-23,Medium
+EMP0415,5.2,9.5,rotating,10,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-23,Medium
+EMP0416,13.0,4.0,day,3,outdoor,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-28,Low
+EMP0417,6.4,6.0,extended,10,outdoor,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-22,Low
+EMP0418,6.4,7.6,night,4,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-04,Low
+EMP0419,12.7,2.8,rotating,4,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-09,Medium
+EMP0420,9.4,3.2,night,7,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-02-24,Medium
+EMP0421,15.1,8.5,rotating,7,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-25,Medium
+EMP0422,8.5,6.7,night,5,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-27,Low
+EMP0423,14.9,9.2,extended,1,poor lighting,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-30,Medium
+EMP0424,5.4,9.8,rotating,4,poor lighting,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-03-03,Low
+EMP0425,9.4,9.9,night,3,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-02-06,Low
+EMP0426,16.8,7.7,rotating,1,poor lighting,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-23,Medium
+EMP0427,17.8,3.9,rotating,8,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-19,High
+EMP0428,7.1,4.2,extended,9,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-22,Medium
+EMP0429,14.0,3.5,day,6,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-29,Medium
+EMP0430,5.6,3.6,rotating,9,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-10-30,High
+EMP0431,5.4,5.5,rotating,5,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-01-07,Medium
+EMP0432,13.1,9.7,rotating,3,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-15,Low
+EMP0433,8.1,8.0,day,3,bright lights,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-18,Low
+EMP0434,11.9,8.3,rotating,3,outdoor,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-03,Low
+EMP0435,10.9,3.3,day,6,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-02-06,Medium
+EMP0436,5.2,9.1,extended,6,normal,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-06,Low
+EMP0437,7.6,3.0,day,2,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-06,Medium
+EMP0438,16.4,9.8,extended,8,hot,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-22,Medium
+EMP0439,16.1,6.1,night,4,cold,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-20,Medium
+EMP0440,17.3,4.9,rotating,2,noisy,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-03-18,Medium
+EMP0441,16.6,6.6,rotating,2,poor lighting,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-12-26,Medium
+EMP0442,13.2,5.7,extended,10,noisy,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-04-03,Medium
+EMP0443,9.7,9.8,rotating,9,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-11,Low
+EMP0444,12.0,2.9,night,8,normal,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-04-28,High
+EMP0445,13.3,4.7,extended,10,noisy,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-22,Medium
+EMP0446,17.7,7.3,day,8,hot,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-29,Medium
+EMP0447,5.3,7.5,extended,9,noisy,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-01-21,Low
+EMP0448,7.7,5.8,rotating,8,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-05,Low
+EMP0449,13.3,8.1,rotating,2,outdoor,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-13,Low
+EMP0450,11.8,6.9,extended,7,poor lighting,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2025-12-03,Medium
+EMP0451,5.1,6.1,night,1,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-15,Low
+EMP0452,7.0,3.8,night,4,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-08,Medium
+EMP0453,18.0,5.8,rotating,3,hot,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-06,Medium
+EMP0454,8.6,5.5,extended,5,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-10-31,Medium
+EMP0455,9.9,6.4,night,7,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2025-11-29,Medium
+EMP0456,5.4,9.7,day,2,outdoor,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-12,Low
+EMP0457,7.7,9.1,extended,8,normal,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-02-17,Low
+EMP0458,13.5,7.1,day,7,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-03,Low
+EMP0459,16.9,8.1,day,6,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-02-08,Low
+EMP0460,13.7,6.2,night,2,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-05,Medium
+EMP0461,14.2,4.9,day,10,noisy,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-03-05,High
+EMP0462,10.8,5.6,rotating,9,outdoor,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-12-18,Medium
+EMP0463,13.9,3.0,night,7,outdoor,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-12-04,High
+EMP0464,15.7,3.9,night,1,normal,Mild fatigue after a regular shift. Sleep was adequate and environment comfortable.,2026-04-16,High
+EMP0465,7.8,7.8,extended,8,bright lights,"Feeling fine today, had adequate rest and workload is manageable.",2025-11-05,Low
+EMP0466,12.3,5.3,extended,3,poor lighting,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-01-29,Medium
+EMP0467,7.6,8.8,rotating,2,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-04-16,Low
+EMP0468,17.5,6.8,night,4,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2026-02-19,Medium
+EMP0469,16.1,6.3,extended,1,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-26,Medium
+EMP0470,12.5,4.2,rotating,5,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-29,Medium
+EMP0471,8.2,4.1,extended,9,poor lighting,"Feeling fine today, had adequate rest and workload is manageable.",2026-04-27,Medium
+EMP0472,15.8,7.5,rotating,6,hot,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-26,Medium
+EMP0473,13.0,9.9,rotating,5,bright lights,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-11,Low
+EMP0474,16.6,8.2,extended,10,bright lights,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2025-11-05,Medium
+EMP0475,11.0,2.7,rotating,5,cold,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2026-01-19,High
+EMP0476,17.9,6.9,rotating,4,bright lights,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-11-04,Medium
+EMP0477,16.7,8.4,rotating,6,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2025-11-11,Medium
+EMP0478,5.4,3.9,rotating,3,bright lights,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-13,Medium
+EMP0479,13.2,9.2,rotating,4,noisy,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-01-11,Medium
+EMP0480,7.6,5.0,extended,5,outdoor,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-29,Low
+EMP0481,12.1,7.3,day,10,cold,Tired from extended shift but coping. Minor stress from upcoming deadlines.,2025-12-21,Low
+EMP0482,11.4,7.6,day,7,outdoor,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-24,Low
+EMP0483,17.8,5.1,night,8,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-08,High
+EMP0484,6.5,7.2,day,1,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2026-03-06,Low
+EMP0485,14.7,3.8,day,8,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-01-07,Medium
+EMP0486,17.5,5.5,day,7,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-03-08,Medium
+EMP0487,16.5,9.6,night,9,normal,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2025-11-19,Medium
+EMP0488,16.3,4.2,night,5,normal,Dizzy spells and forgetfulness after a 14-hour shift. Hands shaking slightly.,2025-12-21,High
+EMP0489,15.5,3.8,rotating,5,cold,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2025-11-27,High
+EMP0490,13.6,5.8,rotating,3,cold,"Well rested and focused. Energy levels good, no fatigue symptoms noted.",2026-03-11,Medium
+EMP0491,15.4,9.3,night,1,noisy,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-03-05,Low
+EMP0492,6.4,6.9,day,6,cold,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-13,Low
+EMP0493,4.7,7.0,day,2,normal,"Feeling fine today, had adequate rest and workload is manageable.",2026-01-12,Low
+EMP0494,7.5,3.4,night,3,bright lights,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-02-10,Medium
+EMP0495,11.3,3.3,night,10,cold,"Feeling fine today, had adequate rest and workload is manageable.",2025-12-19,High
+EMP0496,5.6,3.4,extended,2,noisy,Feeling drowsy despite caffeine. Night shift circadian disruption affecting performance.,2026-03-08,Medium
+EMP0497,17.6,8.7,extended,6,hot,Struggling with the rotating schedule. Persistent headaches and difficulty concentrating.,2026-04-18,Medium
+EMP0498,13.6,9.3,rotating,8,noisy,"Extremely exhausted after consecutive night shifts. Unable to focus, making frequent errors.",2026-04-25,Medium
+EMP0499,15.7,9.3,night,8,normal,Overwhelmed with workload and sleep deprivation. Anxious and unable to make decisions.,2026-04-09,Medium
+EMP0500,7.6,3.3,extended,4,hot,Completely burnt out. Cannot keep eyes open. Dangerous to continue operating machinery.,2025-12-31,Medium
